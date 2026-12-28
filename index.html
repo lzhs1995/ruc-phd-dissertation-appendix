@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>独立附录在线编号检索与核验系统 · 子代的夫妻关系对代际关系的影响研究</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="ruc-topbar">
+    <div class="ruc-topbar-inner">
+      <div class="masthead-kicker">
+        <span>中国人民大学博士学位论文 · 独立附录在线检索系统（入口二）</span>
+        <a class="masthead-switch-link" href="./pdf/index.html">入口一：全量带目录 PDF 直读与下载 →</a>
+      </div>
+      <h1 class="masthead-title">子代的夫妻关系对代际关系的影响研究</h1>
+      <p class="masthead-subtitle">
+        作者：卢瑞鹏（学号：2019000725） ｜ 全量收录：Word 独立附录 531 表 ＋ 第五章电子附表 7 表（7,644 行）＋ 纸质正文与脚注引用反查 192 条
+      </p>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <!-- 4-Layer Smart Search Card -->
+    <section class="card search-card" aria-label="附表编号与关键词检索">
+      <form id="searchForm" class="search-row" autocomplete="off">
+        <div class="search-input-wrap">
+          <span class="search-icon" aria-hidden="true">&#128269;</span>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="输入附表号、区间或关键词（如 A5.6-12、D-24、Excel表02、A6.7-A6.10、家务、TDFE）"
+            aria-label="输入附表编号、区间或关键词"
+          />
+          <button type="button" id="clearSearchBtn" class="search-clear-btn" title="清空检索词" aria-label="清空">&times;</button>
+        </div>
+        <button type="submit" class="search-submit-btn">立即检索</button>
+      </form>
+
+      <!-- 8 Clickable Quick-Example Chips -->
+      <div class="chips-bar" id="exampleChipsBar">
+        <span class="chips-label">快捷示例：</span>
+        <button type="button" class="example-chip" data-query="A-1 (跨章同名演示)">A-1 (跨章同名演示)</button>
+        <button type="button" class="example-chip" data-query="A5.6-12">A5.6-12</button>
+        <button type="button" class="example-chip" data-query="Excel表02">Excel表02</button>
+        <button type="button" class="example-chip" data-query="A6.3b">A6.3b</button>
+        <button type="button" class="example-chip" data-query="A6.7-A6.10 (区间展开)">A6.7-A6.10 (区间展开)</button>
+        <button type="button" class="example-chip" data-query="D-24">D-24</button>
+        <button type="button" class="example-chip" data-query="附表B-1">附表B-1</button>
+        <button type="button" class="example-chip" data-query="表A5.1">表A5.1</button>
+      </div>
+
+      <!-- 1-Tap Chapter Filter Pills -->
+      <div class="chapter-pills" id="chapterPillsBar" role="tablist" aria-label="按章节筛选">
+        <button type="button" class="chapter-pill active" data-tab="all">全部(538)</button>
+        <button type="button" class="chapter-pill" data-tab="ch4">第四章(249)</button>
+        <button type="button" class="chapter-pill" data-tab="ch5">第五章(63)</button>
+        <button type="button" class="chapter-pill" data-tab="ch5_excel">第五章Excel(7表·7644行)</button>
+        <button type="button" class="chapter-pill" data-tab="ch6">第六章(23)</button>
+        <button type="button" class="chapter-pill" data-tab="ch7">第七章(196)</button>
+      </div>
+    </section>
+
+    <!-- Layer 4: Reverse Printed-Dissertation Navigation (192 Pointers) -->
+    <section class="card reverse-nav-card" aria-label="按手持纸质正文章节页码表号脚注反查">
+      <button type="button" id="reverseNavToggle" class="reverse-nav-toggle" aria-expanded="false">
+        <span class="reverse-nav-title">
+          <span>按手持纸质正文章节 / 页码 / 表号 / 脚注反查</span>
+          <span class="badge-count">全篇 192 条正文与脚注指针 100% 映射</span>
+        </span>
+        <span id="reverseNavChevron" class="reverse-nav-chevron">展开反查目录 &#9662;</span>
+      </button>
+      <div id="reverseNavBody" class="reverse-nav-body">
+        <div class="reverse-controls">
+          <div class="reverse-ch-tabs" id="reverseChTabs">
+            <button type="button" class="rev-tab-btn active" data-rev-ch="all">全部章节 (192)</button>
+            <button type="button" class="rev-tab-btn" data-rev-ch="4">第四章</button>
+            <button type="button" class="rev-tab-btn" data-rev-ch="5">第五章</button>
+            <button type="button" class="rev-tab-btn" data-rev-ch="6">第六章</button>
+            <button type="button" class="rev-tab-btn" data-rev-ch="7">第七章</button>
+          </div>
+          <input
+            type="search"
+            id="reverseFilterInput"
+            class="reverse-filter-input"
+            placeholder="输入正文阿拉伯页码(如 68、151)、表号或脚注号筛选..."
+          />
+        </div>
+        <div id="citationsListContainer" class="citations-list">
+          <div style="padding:14px;color:#767676;font-size:13px;">正在加载 192 条正文引用索引...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ch4 vs Ch7 Same-Code Disambiguation Banner -->
+    <div id="disambigContainer"></div>
+
+    <!-- Results Toolbar & Cards List -->
+    <div id="resultsToolbar" class="results-toolbar">
+      <span id="resultsSummaryText">正在初始化 538 表主目录索引...</span>
+      <div id="resultsBatchActions" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+    </div>
+
+    <section id="resultsList" aria-live="polite"></section>
+    <div id="listPagination" class="pagination-bar"></div>
+
+    <footer class="footer-note">
+      中国人民大学博士学位论文配套独立附录检索系统 ｜ 卢瑞鹏（2019000725）<br />
+      主节点：<a href="https://garden.academic-ruc.cc/appendix/" style="color:#A5222D;text-decoration:none;">garden.academic-ruc.cc/appendix</a>
+      ｜ GitHub 备用镜像：<a href="https://lzhs1995.github.io/ruc-phd-dissertation-appendix/" style="color:#A5222D;text-decoration:none;">lzhs1995.github.io/ruc-phd-dissertation-appendix</a>
+    </footer>
+  </main>
+
+  <div id="toastMsg" class="toast-msg" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
