@@ -2,8 +2,8 @@
 
 中国人民大学社会学博士学位论文 **《子代的夫妻关系对代际关系的影响研究》**（作者：卢瑞鹏，学号：`2019000725`）配套全量独立附录在线编号检索系统与带三级书签目录电子合集（Word `531` 表 + 第五章电子附表 `7` 表 `7,644` 行）。
 
-- **在线入口一（全量带目录 PDF 直读与分卷下载）**：[./pdf/index.html](./pdf/index.html)
-- **在线入口二（正文附录编号即输即查在线系统）**：[./index.html](./index.html)
+- **在线入口一（全量带目录 PDF 直读与分卷下载）**：[阅读或下载附录 PDF](https://garden.academic-ruc.cc/appendix/pdf/) · [备用镜像](https://lzhs1995.github.io/ruc-phd-dissertation-appendix/pdf/)
+- **在线入口二（正文附录编号即输即查在线系统）**：[按附表编号检索](https://garden.academic-ruc.cc/appendix/) · [备用镜像](https://lzhs1995.github.io/ruc-phd-dissertation-appendix/)
 
 ## 功能概览 (Features)
 
